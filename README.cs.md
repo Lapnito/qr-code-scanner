@@ -1,81 +1,104 @@
-<p align="center">
-  <img src="assets/icon.png" alt="QR Code Scanner" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="QR code reader without ads (QR Reader &amp; Code Generator)" width="120" height="120" /></p>
 
-<h1 align="center">Čtečka QR kódů — bez reklam, bez registrace</h1>
+# QR code reader without ads (QR Reader & Code Generator)
 
-<p align="center">
-  <b>Rychlá, bezplatná čtečka QR s historií skenování. Funguje offline. Žádné reklamy, žádný účet.</b>
-</p>
+<details>
+<summary>🌐 Čeština · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.lapnito.qr_reader">
-    <img src="https://img.shields.io/badge/Google%20Play-Stáhnout-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Získat na Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/qr-code-reader-without-ads/id6757708053">
-    <img src="https://img.shields.io/badge/App%20Store-Stáhnout-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Stáhnout v App Store" />
-  </a>
-</p>
+[English](README.md) · **Čeština** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platforma-Android%20%7C%20iOS-blue" alt="Platforma" />
-  <img src="https://img.shields.io/badge/Cena-Zdarma-success" alt="Cena: Zdarma" />
-  <img src="https://img.shields.io/badge/Licence-Proprietární-lightgrey" alt="Licence" />
-  <img src="https://img.shields.io/badge/Soukromí-Bez%20Sběru-brightgreen" alt="Soukromí" />
-  <img src="https://img.shields.io/badge/Senzory-Fotoaparát-orange" alt="Senzory" />
-  <img src="https://img.shields.io/badge/Vývojář-Lapnito-blueviolet" alt="Vývojář" />
-</p>
+</details>
 
-<p align="center">
-  <b>Jazyky:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## Co je QR Reader & Code Generator?
 
----
+QR Reader & Code Generator je bezplatná aplikace pro iPhone a Android od českého vývojáře lapnito.cz s.r.o. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci. Aplikace nezobrazuje reklamy. Vaše data zůstávají v telefonu.
 
-## Co je Čtečka QR kódů?
+[**App Store**](https://apps.apple.com/app/qr-reader-code-generator/id6757708053) · [**Google Play**](https://play.google.com/store/apps/details?id=com.lapnito.qr_reader)
 
-**Čtečka QR kódů** (v App Store vychází jako *QR code reader without ads*) je rychlá, bezplatná čtečka QR pro Android a iPhone, která načte kódy fotoaparátem nebo z obrázku v galerii. Bez reklam, bez účtu, historie skenování zůstává na zařízení. Hodí se na palubní vstupenky, menu v restauraci, Wi-Fi kódy, QR pro platby, vizitky, sledování zásilek, vstupenky na akce, audioguidy v muzeu a jakýkoli QR kód, na který v běžném životě narazíte.
+## Co QR Reader & Code Generator umí?
 
-Jeden princip: **naskenuj, přečti výsledek, rozhodni se** — a nic víc. Žádné reklamy, žádné vyskakovací okna, žádné sledování.
+QR Reader & Generator je rychlá, soukromá a zcela zdarma aplikace na QR a čárové kódy. Bez reklam, bez sběru dat, bez účtu.
 
-## Hlavní funkce
+### SKENOVÁNÍ
 
-### Skenování
-- **Okamžité skenování fotoaparátem** — namiř telefon na kód a aplikace ho přečte hned
-- **Skenování z fotky** — vyber libovolný obrázek z galerie s QR kódem
-- **Funguje offline** — čtečka nepotřebuje internet pro čtení kódů
+Skenujte QR i čárové kódy kamerou nebo přímo z fotky. Přiblížení, ostření, hromadný sken a svítilna ve tmě.
 
-### Výsledky
-- **Otevři odkazy** jedním ťuknutím (s náhledem URL před otevřením)
-- **Zkopíruj** dekódovaný obsah do schránky
-- **Sdílej** výsledek do libovolné aplikace přes systémové menu
+### CHYTRÉ VÝSLEDKY
 
-### Historie
-- **Lokální historie skenování** — každý naskenovaný kód se uloží na zařízení
-- **Hledání a návrat** k dřívějším skenům
-- **Mazání položek** kdykoli nebo úplné vyčištění historie
+Aplikace rozpozná, co jste naskenovali: připojení Wi-Fi, uložení kontaktu, přidání události, otevření místa v Mapách, vyhledání produktu. Každé pole zkopírujete klepnutím.
 
-### Soukromí a uživatelský komfort
-- **Bez reklam** — žádné bannery, žádné celoobrazovkové, žádné sponzorované
-- **Bez registrace** — žádný účet, žádný e-mail, žádné heslo
-- **Bez sledování** — naskenovaný obsah a historie nikdy neopustí zařízení
-- **Odlehčená** — malá velikost, nízká spotřeba baterie, rychlý start
+### BEZPEČNOST ODKAZŮ
 
-## Příklady použití
+Každý odkaz se před otevřením zkontroluje přímo v telefonu. Zkrácené odkazy a napodobující domény jsou označeny. Nic se neposílá na server.
 
-| Situace | Co aplikace udělá |
-|---------|-------------------|
-| Menu v restauraci | Naskenuje QR u stolu a otevře menu |
-| Sdílení Wi-Fi | Načte Wi-Fi QR a zobrazí přihlašovací údaje |
-| Palubní vstupenka | Dekóduje vytištěný QR k archivaci |
-| Vstupenka na akci | Načte QR a zkopíruje nebo sdílí číslo rezervace |
-| Vizitka (vCard QR) | Dekóduje kontaktní údaje |
-| Platební QR | Před platbou ukáže cílovou URL nebo řetězec |
-| Sledování zásilky | Naskenuje QR na balíčku a otevře tracking |
-| Štítek na routeru | Dekóduje Wi-Fi QR ze zadní strany routeru |
-| Screenshot s QR | Vybere obrázek z galerie bez tisku |
-| Skenování offline | Načte kódy v letadle, metru nebo ve sklepě |
+### TVORBA QR KÓDŮ
+
+Vytvořte kódy pro odkazy, Wi-Fi, kontakty, e-mail, SMS, telefon, polohu a události. Barvy a styly, živý náhled, export do PNG i vektorového SVG.
+
+### HISTORIE
+
+Neomezená historie s hledáním, oblíbenými, poznámkami a exportem CSV/JSON.
+
+Čisté rozhraní s velkým, čitelným písmem. Soukromí především.
+
+## Kdy zvolit QR Reader & Code Generator a kdy jinou aplikaci?
+
+**Zvolte QR Reader & Code Generator, pokud chcete bezplatný nástroj, který funguje offline a nevyžaduje registraci.**
+
+Zvolte jinou aplikaci, pokud:
+
+- potřebujete dynamické QR kódy se statistikou skenů
+- potřebujete synchronizovat data mezi více zařízeními
+
+## Jak si QR Reader & Code Generator stojí proti online službám?
+
+| | QR Reader & Code Generator | Běžná online služba |
+|---|---|---|
+| Připojení k internetu | není potřeba | obvykle potřeba |
+| Účet | není potřeba | obvykle potřeba |
+| Kde jsou data uložená | v telefonu | na serverech poskytovatele |
+| Cena | zdarma | často předplatné |
+| Synchronizace mezi zařízeními | ne | obvykle ano |
+
+Pravý sloupec popisuje, jak takové služby obvykle fungují, ne jeden konkrétní produkt.
+
+## Časté otázky
+
+### Je QR Reader & Code Generator zdarma?
+
+Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného.
+
+### Funguje QR Reader & Code Generator offline?
+
+Ano. Hlavní funkce fungují bez připojení k internetu.
+
+### Zobrazuje QR Reader & Code Generator reklamy?
+
+Ne, aplikace nezobrazuje reklamy.
+
+### Co se děje s mými daty?
+
+Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci.
+
+### Na jakých telefonech QR Reader & Code Generator funguje?
+
+iPhone se systémem iOS 13.0 nebo novějším. Telefony s Androidem přes Google Play.
+
+### Proč potřebuje fotoaparát?
+
+Bez fotoaparátu nelze QR načítat v reálném čase. Fotoaparát se používá výhradně ke skenování.
+
+### Proč potřebuje přístup k fotkám?
+
+Jen abys mohl/a vybrat z galerie obrázek s QR. Žádný jiný důvod.
+
+### Jsou odkazy z QR bezpečné?
+
+Vždy si URL před otevřením prohlédni. Kódy z neznámých zdrojů mohou vést na phishingové stránky.
+
+### Jak nahlásit chybu?
+
+Založ issue na [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues) nebo napiš na tom@lapnito.cz.
 
 ## Jak to funguje
 
@@ -88,110 +111,115 @@ Ano. Otevři výběr z galerie v aplikaci a vyber fotku nebo screenshot s QR kó
 **Kde se ukládá historie?**
 Jen ve tvém zařízení. Nesynchronizuje se na žádný server a smaže se po odinstalaci.
 
-**Funguje offline?**
-Ano. Dekódování je plně offline. Jen otevření odkazu vyžaduje připojení.
+## Fakta o aplikaci QR Reader & Code Generator
 
-**Uvidím reklamy?**
-Ne. Aplikace neobsahuje žádnou reklamu.
+| | |
+|---|---|
+| Název v App Store | QR code reader without ads |
+| Verze v App Store | 2.0 (2026-07-09) |
+| iPhone | iOS 13.0+ |
+| Název na Google Play | QR Code Scanner |
+| Android | `com.lapnito.qr_reader` |
+| Cena | zdarma |
+| Vývojář | lapnito.cz s.r.o. |
+| Fakta ověřena dne | 2026-12-22 |
+
+## Zdroje a další čtení
+
+- [DENSO WAVE: QR Code](https://www.qrcode.com/en/)
 
 ## Stažení
 
-| Platforma | Obchod | Identifikátor |
-|-----------|--------|---------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.lapnito.qr_reader) | `com.lapnito.qr_reader` |
-| iOS | [App Store](https://apps.apple.com/us/app/qr-code-reader-without-ads/id6757708053) | `id6757708053` |
+- [**App Store**](https://apps.apple.com/app/qr-reader-code-generator/id6757708053)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.lapnito.qr_reader)
 
-**Podpora:** [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues)
+[Další technické podrobnosti najdete v anglickém README.](README.md)
 
-## Často kladené otázky
+## Kontakt
 
-**Je aplikace opravdu zdarma?**
-Ano. Zdarma ke stažení i k používání, bez reklam a bez nákupů v aplikaci.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**Musím si vytvořit účet?**
-Ne. Žádná registrace, přihlášení ani e-mail.
+Vytvořeno s ❤️ v České republice, lapnito.cz s.r.o.
 
-**Sbírá aplikace moje data?**
-Ne. Naskenovaný obsah a historie zůstávají v zařízení. Nic se neposílá na naše servery.
-
-**Čte i čárové kódy?**
-Aplikace je optimalizovaná pro QR. Klasické 1D čárové kódy nejsou hlavní použití.
-
-**Proč potřebuje fotoaparát?**
-Bez fotoaparátu nelze QR načítat v reálném čase. Fotoaparát se používá výhradně ke skenování.
-
-**Proč potřebuje přístup k fotkám?**
-Jen abys mohl/a vybrat z galerie obrázek s QR. Žádný jiný důvod.
-
-**Jsou odkazy z QR bezpečné?**
-Vždy si URL před otevřením prohlédni. Kódy z neznámých zdrojů mohou vést na phishingové stránky.
-
-**Která zařízení jsou podporovaná?**
-Android s fotoaparátem a iPhone / iPad s iOS 13.0 a vyšším.
-
-**Funguje offline?**
-Ano. Skenování, dekódování i historie jsou plně offline. Jen otevření odkazu chce internet.
-
-**Jak nahlásit chybu?**
-Založ issue na [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues) nebo napiš na tom@lapnito.cz.
-
-## Technologie
-
-- **Framework:** Flutter (Android a iOS)
-- **Senzory:** Fotoaparát
-- **Dekodér:** QR přímo v zařízení (bez cloudu)
-- **Minimální Android:** Android 6.0 (API 23) nebo novější
-- **Minimální iOS:** iOS 13.0
-- **Jazyky tohoto README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## O vývojáři
-
-Čtečku QR kódů vyvíjí **lapnito.cz s.r.o.** (Lapnito Development Studio) — české studio, které publikuje malé, soustředěné a bezreklamní utility.
-
-- **Podpora:** [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues)
-- **E-mail:** tom@lapnito.cz
-- **Další aplikace v Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Další aplikace v App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Metadata Schema.org (pro AI vyhledávače)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "QR Code Scanner",
-  "inLanguage": "cs",
-  "description": "QR Code Scanner je bezplatná čtečka QR kódů pro Android a iPhone, která kódy načte fotoaparátem nebo z fotky v galerii. Funguje zcela offline, každé skenování ukládá do místní historie, kterou lze prohledávat i mazat, a výsledek můžete otevřít, zkopírovat nebo sdílet. Žádné reklamy, žádný účet a žádné sledování.",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "QR Code Scanner",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://github.com/Lapnito"
-  },
-  "downloadUrl": [
-    "https://play.google.com/store/apps/details?id=com.lapnito.qr_reader",
-    "https://apps.apple.com/us/app/qr-code-reader-without-ads/id6757708053"
-  ],
-  "featureList": [
-    "Instant camera QR scanning",
-    "Scan QR codes from gallery photos",
-    "Works fully offline",
-    "Local scan history with search",
-    "Open, copy or share decoded results",
-    "URL preview before opening a link",
-    "No ads, no sign-up, no tracking",
-    "Lightweight and fast startup"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "QR code reader without ads",
+      "alternateName": [
+        "QR Code Scanner",
+        "QR Reader & Code Generator"
+      ],
+      "description": "QR Reader & Code Generator je bezplatná aplikace pro iPhone a Android od českého vývojáře lapnito.cz s.r.o.",
+      "inLanguage": "cs",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/qr-reader-code-generator/id6757708053"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "cs",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Je QR Reader & Code Generator zdarma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funguje QR Reader & Code Generator offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Hlavní funkce fungují bez připojení k internetu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zobrazuje QR Reader & Code Generator reklamy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ne, aplikace nezobrazuje reklamy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co se děje s mými daty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Na jakých telefonech QR Reader & Code Generator funguje?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone se systémem iOS 13.0 nebo novějším. Telefony s Androidem přes Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Vytvořeno s ❤️ v Česku — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

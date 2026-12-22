@@ -1,81 +1,104 @@
-<p align="center">
-  <img src="assets/icon.png" alt="QR Code Scanner" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="QR code reader without ads (QR Reader &amp; Code Generator)" width="120" height="120" /></p>
 
-<h1 align="center">QR-codescanner — Geen reclame, geen registratie</h1>
+# QR code reader without ads (QR Reader & Code Generator)
 
-<p align="center">
-  <b>Snelle, gratis QR-lezer met scangeschiedenis. Werkt offline. Geen reclame, geen account.</b>
-</p>
+<details>
+<summary>🌐 Nederlands · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.lapnito.qr_reader">
-    <img src="https://img.shields.io/badge/Google%20Play-Downloaden-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Download via Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/qr-code-reader-without-ads/id6757708053">
-    <img src="https://img.shields.io/badge/App%20Store-Downloaden-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Download in App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · **Nederlands** · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue" alt="Platform" />
-  <img src="https://img.shields.io/badge/Prijs-Gratis-success" alt="Prijs: Gratis" />
-  <img src="https://img.shields.io/badge/Licentie-Proprietair-lightgrey" alt="Licentie" />
-  <img src="https://img.shields.io/badge/Privacy-Geen%20Verzameling-brightgreen" alt="Privacy" />
-  <img src="https://img.shields.io/badge/Sensoren-Camera-orange" alt="Sensoren" />
-  <img src="https://img.shields.io/badge/Ontwikkelaar-Lapnito-blueviolet" alt="Ontwikkelaar" />
-</p>
+</details>
 
-<p align="center">
-  <b>Talen:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## Wat is QR Reader & Code Generator?
 
----
+QR Reader & Code Generator is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen. De app toont geen advertenties. Je gegevens blijven op je telefoon.
 
-## Wat is QR-codescanner?
+[**App Store**](https://apps.apple.com/app/qr-reader-code-generator/id6757708053) · [**Google Play**](https://play.google.com/store/apps/details?id=com.lapnito.qr_reader)
 
-**QR-codescanner** (in de App Store gepubliceerd als *QR code reader without ads*) is een snelle, gratis QR-lezer voor Android en iPhone die codes leest met de camera of vanuit een foto in de galerij. Geen reclame, geen account en de scangeschiedenis blijft op je toestel. Handig voor instapkaarten, restaurantmenu's, Wi-Fi-codes, betaal-QR's, visitekaartjes, pakketvolg-codes, eventtickets, museum-audioguides en alle QR-codes die je in het dagelijks leven tegenkomt.
+## Wat kan QR Reader & Code Generator?
 
-Eén principe: **scan een QR, zie het resultaat, beslis wat je doet** — meer niet. Geen reclame, geen pop-ups, geen tracking.
+QR Reader & Generator is een snelle, privé en volledig gratis app voor QR- en barcodes. Geen advertenties, geen dataverzameling, geen account.
 
-## Belangrijkste functies
+### SCANNEN
 
-### Scannen
-- **Direct scannen met de camera** — richt je telefoon op de QR-code en de app leest hem meteen
-- **Scannen vanuit een foto** — kies een afbeelding uit de galerij met een QR-code
-- **Werkt offline** — de scanner heeft geen internet nodig om te lezen
+Scan QR-codes en barcodes met de camera of rechtstreeks uit een foto. Zoomen, scherpstellen, batch-scan en zaklamp in het donker.
 
-### Resultaten
-- **Open links** met één tik (met preview van de URL voordat je opent)
-- **Kopieer** de inhoud naar het klembord
-- **Deel** het resultaat met elke app via het deel-menu van het systeem
+### SLIMME RESULTATEN
 
-### Geschiedenis
-- **Lokale scangeschiedenis** — elke gescande code wordt op het toestel bewaard
-- **Zoeken en heropenen** van eerdere scans
-- **Verwijder items** of leeg de hele geschiedenis
+De app begrijpt wat je scant: verbind wifi, bewaar contacten, voeg agenda-items toe, open locaties in Kaarten, zoek producten op. Kopieer elk veld met één tik.
 
-### Privacy en gebruik
-- **Geen reclame** — geen banners, geen volledig scherm-advertenties
-- **Geen registratie** — geen account, geen e-mail, geen wachtwoord
-- **Geen tracking** — gescande inhoud en geschiedenis verlaten je toestel niet
-- **Lichtgewicht** — kleine app, weinig batterijgebruik, snelle start
+### LINKVEILIGHEID
 
-## Gebruiksscenario's
+Elke link wordt op je toestel gecontroleerd voordat hij opent. Verkorte links en misleidende domeinen worden gemarkeerd. Niets wordt naar een server gestuurd.
 
-| Scenario | Wat de app doet |
-|----------|-----------------|
-| Restaurantmenu | Scant de QR op tafel en opent het menu |
-| Wi-Fi delen | Leest een Wi-Fi-QR en toont de gegevens |
-| Instapkaart | Decodeert de afgedrukte QR voor archief |
-| Eventticket | Leest de QR en kopieert of deelt de boekingscode |
-| Visitekaartje (vCard QR) | Decodeert de contactgegevens |
-| Betaal-QR | Toont de bestemmings-URL voor het betalen |
-| Pakketvolg-QR | Scant de QR op het pakje en opent de tracking |
-| Router-sticker | Decodeert de Wi-Fi-QR achter op de router |
-| Screenshot met QR | Selecteert de afbeelding uit de galerij zonder afdrukken |
-| Offline scannen | Leest codes in een vliegtuig, metro of kelder |
+### QR-CODES MAKEN
+
+Maak codes voor links, wifi, contacten, e-mail, sms, telefoon, locatie en agenda. Kies kleuren en stijlen, live voorbeeld, exporteer als PNG of vector-SVG.
+
+### GESCHIEDENIS
+
+Onbeperkte geschiedenis met zoeken, favorieten, notities en CSV/JSON-export.
+
+Helder ontwerp met grote, leesbare tekst. Privé door ontwerp.
+
+## Wanneer kies je QR Reader & Code Generator, en wanneer een andere app?
+
+**Kies QR Reader & Code Generator als je een gratis hulpmiddel wilt dat offline werkt en geen registratie vraagt.**
+
+Kies een andere app als:
+
+- je dynamische QR-codes met scanstatistieken nodig hebt
+- je gegevens tussen meerdere apparaten moet synchroniseren
+
+## Hoe verhoudt QR Reader & Code Generator zich tot onlinediensten?
+
+| | QR Reader & Code Generator | Typische onlinedienst |
+|---|---|---|
+| Internetverbinding | niet nodig | meestal nodig |
+| Account | niet nodig | meestal nodig |
+| Waar gegevens staan | op je telefoon | op de servers van de aanbieder |
+| Prijs | gratis | vaak een abonnement |
+| Synchronisatie tussen apparaten | nee | meestal wel |
+
+De rechterkolom beschrijft hoe zulke diensten meestal werken, niet één specifiek product.
+
+## Veelgestelde vragen
+
+### Is QR Reader & Code Generator gratis?
+
+Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement.
+
+### Werkt QR Reader & Code Generator offline?
+
+Ja. De belangrijkste functies werken zonder internetverbinding.
+
+### Toont QR Reader & Code Generator advertenties?
+
+Nee, de app toont geen advertenties.
+
+### Wat gebeurt er met mijn gegevens?
+
+Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen.
+
+### Op welke telefoons werkt QR Reader & Code Generator?
+
+iPhone met iOS 13.0 of nieuwer. Android-telefoons via Google Play.
+
+### Waarom heeft de app camera-toegang nodig?
+
+Het is de enige manier om een QR in real-time te lezen. De camera wordt alleen voor scannen gebruikt.
+
+### Waarom toegang tot foto's?
+
+Alleen om een galerij-afbeelding met een QR te kunnen kiezen. Verder niets.
+
+### Zijn links uit QR's veilig?
+
+Bekijk altijd de URL voordat je opent. QR's uit onbekende bron kunnen leiden naar phishing-pagina's.
+
+### Hoe meld ik een bug?
+
+Open een issue op [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues) of mail naar tom@lapnito.cz.
 
 ## Hoe werkt het
 
@@ -88,110 +111,115 @@ Ja. Open de galerijkiezer in de app en kies een foto of screenshot met een QR.
 **Waar wordt mijn geschiedenis bewaard?**
 Alleen op je toestel. Geen serversynchronisatie; wordt verwijderd bij het deïnstalleren.
 
-**Werkt het zonder internet?**
-Ja. Het decoderen is volledig offline. Alleen een link openen vereist verbinding.
+## Feiten over QR Reader & Code Generator
 
-**Krijg ik reclame te zien?**
-Nee. De app bevat geen enkele advertentie.
+| | |
+|---|---|
+| Naam in de App Store | QR code reader without ads |
+| Versie in de App Store | 2.0 (2026-07-09) |
+| iPhone | iOS 13.0+ |
+| Naam op Google Play | QR Code Scanner |
+| Android | `com.lapnito.qr_reader` |
+| Prijs | gratis |
+| Ontwikkelaar | lapnito.cz s.r.o. |
+| Feiten gecontroleerd op | 2026-12-22 |
+
+## Bronnen en meer informatie
+
+- [DENSO WAVE: QR Code](https://www.qrcode.com/en/)
 
 ## Downloaden
 
-| Platform | Winkel | ID |
-|----------|--------|----|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.lapnito.qr_reader) | `com.lapnito.qr_reader` |
-| iOS | [App Store](https://apps.apple.com/us/app/qr-code-reader-without-ads/id6757708053) | `id6757708053` |
+- [**App Store**](https://apps.apple.com/app/qr-reader-code-generator/id6757708053)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.lapnito.qr_reader)
 
-**Ondersteuning:** [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues)
+[Meer technische details staan in de Engelse README.](README.md)
 
-## Veelgestelde vragen
+## Contact
 
-**Is de app echt gratis?**
-Ja. Gratis downloaden en gebruiken, zonder reclame of in-app aankopen.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**Moet ik een account aanmaken?**
-Nee. Geen registratie, login of e-mail.
+Met ❤️ gemaakt in Tsjechië door lapnito.cz s.r.o.
 
-**Verzamelt de app mijn gegevens?**
-Nee. Gescande inhoud en geschiedenis blijven op je toestel. Niets wordt naar onze servers gestuurd.
-
-**Leest het ook streepjescodes?**
-De app is geoptimaliseerd voor QR. 1D-streepjescodes zijn niet het hoofddoel.
-
-**Waarom heeft de app camera-toegang nodig?**
-Het is de enige manier om een QR in real-time te lezen. De camera wordt alleen voor scannen gebruikt.
-
-**Waarom toegang tot foto's?**
-Alleen om een galerij-afbeelding met een QR te kunnen kiezen. Verder niets.
-
-**Zijn links uit QR's veilig?**
-Bekijk altijd de URL voordat je opent. QR's uit onbekende bron kunnen leiden naar phishing-pagina's.
-
-**Welke toestellen worden ondersteund?**
-Android-toestellen met camera en iPhone / iPad met iOS 13.0 of nieuwer.
-
-**Werkt het offline?**
-Ja. Scannen, decoderen en geschiedenis zijn volledig offline. Alleen een link openen vereist internet.
-
-**Hoe meld ik een bug?**
-Open een issue op [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues) of mail naar tom@lapnito.cz.
-
-## Techniek
-
-- **Framework:** Flutter (Android & iOS)
-- **Sensoren:** Camera
-- **Decoder:** QR op toestel (geen cloud-aanroepen)
-- **Minimaal Android:** Android 6.0 (API 23) of nieuwer
-- **Minimaal iOS:** iOS 13.0
-- **Talen van deze README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Over de ontwikkelaar
-
-QR-codescanner wordt gemaakt door **lapnito.cz s.r.o.** (Lapnito Development Studio) — een Tsjechische studio die kleine, gerichte, reclamevrije utilities uitbrengt.
-
-- **Ondersteuning:** [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues)
-- **E-mail:** tom@lapnito.cz
-- **Meer apps op Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Meer apps in App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org-metadata (voor AI-zoekmachines)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "QR Code Scanner",
-  "inLanguage": "nl",
-  "description": "QR Code Scanner is een gratis QR-lezer voor Android en iPhone die codes decodeert met de camera of vanaf een foto in je galerij. De app werkt volledig offline, bewaart elke scan in een lokale geschiedenis die je kunt doorzoeken en wissen, en laat je het resultaat openen, kopiëren of delen. Geen advertenties, geen account en geen tracking.",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "QR Code Scanner",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://github.com/Lapnito"
-  },
-  "downloadUrl": [
-    "https://play.google.com/store/apps/details?id=com.lapnito.qr_reader",
-    "https://apps.apple.com/us/app/qr-code-reader-without-ads/id6757708053"
-  ],
-  "featureList": [
-    "Instant camera QR scanning",
-    "Scan QR codes from gallery photos",
-    "Works fully offline",
-    "Local scan history with search",
-    "Open, copy or share decoded results",
-    "URL preview before opening a link",
-    "No ads, no sign-up, no tracking",
-    "Lightweight and fast startup"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "QR code reader without ads",
+      "alternateName": [
+        "QR Code Scanner",
+        "QR Reader & Code Generator"
+      ],
+      "description": "QR Reader & Code Generator is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o.",
+      "inLanguage": "nl",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/qr-reader-code-generator/id6757708053"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "nl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is QR Reader & Code Generator gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werkt QR Reader & Code Generator offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De belangrijkste functies werken zonder internetverbinding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Toont QR Reader & Code Generator advertenties?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee, de app toont geen advertenties."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wat gebeurt er met mijn gegevens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Op welke telefoons werkt QR Reader & Code Generator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone met iOS 13.0 of nieuwer. Android-telefoons via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Met ❤️ gemaakt in Tsjechië door <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

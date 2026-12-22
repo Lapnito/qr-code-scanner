@@ -1,197 +1,198 @@
-<p align="center">
-  <img src="assets/icon.png" alt="QR Code Scanner" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="QR code reader without ads (QR Reader &amp; Code Generator)" width="120" height="120" /></p>
 
-<h1 align="center">Trình quét mã QR — Không quảng cáo, không đăng ký</h1>
+# QR code reader without ads (QR Reader & Code Generator)
 
-<p align="center">
-  <b>Trình đọc QR nhanh, miễn phí, có lịch sử quét. Hoạt động ngoại tuyến. Không quảng cáo, không tài khoản.</b>
-</p>
+<details>
+<summary>🌐 Tiếng Việt · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.lapnito.qr_reader">
-    <img src="https://img.shields.io/badge/Google%20Play-Tải%20về-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Tải trên Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/qr-code-reader-without-ads/id6757708053">
-    <img src="https://img.shields.io/badge/App%20Store-Tải%20về-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Tải trên App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · **Tiếng Việt** · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Nền%20tảng-Android%20%7C%20iOS-blue" alt="Nền tảng" />
-  <img src="https://img.shields.io/badge/Giá-Miễn%20phí-success" alt="Giá: Miễn phí" />
-  <img src="https://img.shields.io/badge/Giấy%20phép-Sở%20hữu-lightgrey" alt="Giấy phép" />
-  <img src="https://img.shields.io/badge/Riêng%20tư-Không%20Thu%20Thập-brightgreen" alt="Riêng tư" />
-  <img src="https://img.shields.io/badge/Cảm%20biến-Camera-orange" alt="Cảm biến" />
-  <img src="https://img.shields.io/badge/Nhà%20phát%20triển-Lapnito-blueviolet" alt="Nhà phát triển" />
-</p>
+</details>
 
-<p align="center">
-  <b>Ngôn ngữ:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## QR Reader & Code Generator là gì?
 
----
+QR Reader & Code Generator là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng. Ứng dụng không hiển thị quảng cáo. Dữ liệu của bạn nằm lại trên điện thoại.
 
-## Trình quét mã QR là gì?
+[**App Store**](https://apps.apple.com/app/qr-reader-code-generator/id6757708053) · [**Google Play**](https://play.google.com/store/apps/details?id=com.lapnito.qr_reader)
 
-**Trình quét mã QR** (trên App Store có tên *QR code reader without ads*) là trình đọc QR nhanh, miễn phí cho Android và iPhone, quét mã bằng camera hoặc từ ảnh trong thư viện. Không quảng cáo, không tài khoản, lịch sử quét chỉ lưu trên thiết bị. Phù hợp cho thẻ lên máy bay, thực đơn nhà hàng, mã Wi-Fi, mã QR thanh toán, danh thiếp, theo dõi bưu kiện, vé sự kiện, audio-guide bảo tàng và mọi mã QR gặp trong cuộc sống hàng ngày.
+## QR Reader & Code Generator làm được những gì?
 
-Một nguyên tắc: **quét, xem kết quả, tự quyết định** — chỉ vậy. Không quảng cáo, không pop-up, không theo dõi.
+QR Reader & Generator là ứng dụng QR và mã vạch nhanh, riêng tư và hoàn toàn miễn phí. Không quảng cáo, không thu thập dữ liệu, không cần tài khoản.
 
-## Tính năng chính
+### QUÉT
 
-### Quét
-- **Quét bằng camera tức thì** — hướng máy vào mã QR là đọc ngay
-- **Quét từ ảnh** — chọn bất kỳ ảnh nào trong thư viện có chứa mã QR
-- **Hoạt động ngoại tuyến** — không cần Internet để đọc mã
+Quét mã QR và mã vạch bằng camera hoặc ngay từ ảnh. Thu phóng, lấy nét, quét hàng loạt và đèn pin trong bóng tối.
 
-### Kết quả
-- **Mở liên kết** chỉ với một chạm (xem trước URL trước khi mở)
-- **Sao chép** nội dung đã giải mã vào bộ nhớ tạm
-- **Chia sẻ** kết quả qua menu chia sẻ hệ thống tới mọi ứng dụng
+### KẾT QUẢ THÔNG MINH
 
-### Lịch sử
-- **Lịch sử quét cục bộ** — mọi mã đã quét được lưu trên thiết bị
-- **Tìm kiếm và xem lại** các lần quét trước
-- **Xóa từng mục** hoặc xóa toàn bộ lịch sử
+Ứng dụng hiểu bạn quét gì: kết nối Wi-Fi, lưu danh bạ, thêm sự kiện, mở vị trí trong Bản đồ, tra cứu sản phẩm. Sao chép mọi trường chỉ với một chạm.
 
-### Riêng tư và trải nghiệm
-- **Không quảng cáo** — không banner, toàn màn hình hay tài trợ
-- **Không đăng ký** — không tài khoản, email hay mật khẩu
-- **Không theo dõi** — nội dung quét và lịch sử không rời khỏi thiết bị
-- **Nhẹ** — dung lượng nhỏ, ít hao pin, mở rất nhanh
+### AN TOÀN LIÊN KẾT
 
-## Tình huống sử dụng
+Mỗi liên kết được kiểm tra trên máy trước khi mở. Liên kết rút gọn và tên miền giả mạo được cảnh báo. Không gửi gì lên máy chủ.
 
-| Tình huống | Ứng dụng làm gì |
-|------------|-----------------|
-| Thực đơn nhà hàng | Quét mã trên bàn và mở thực đơn |
-| Chia sẻ Wi-Fi | Đọc mã Wi-Fi và hiển thị thông tin mạng |
-| Thẻ lên máy bay | Giải mã mã in để lưu trữ |
-| Vé sự kiện | Đọc mã, sao chép hoặc chia sẻ mã đặt chỗ |
-| Danh thiếp (vCard QR) | Giải mã thông tin liên hệ |
-| Mã thanh toán | Hiển thị URL/chuỗi đích trước khi thanh toán |
-| Theo dõi bưu kiện | Quét mã trên kiện và mở trang theo dõi |
-| Nhãn router | Giải mã QR Wi-Fi mặt sau router |
-| Ảnh chụp màn hình có QR | Chọn ảnh từ thư viện không cần in |
-| Quét ngoại tuyến | Đọc mã trong máy bay, tàu điện ngầm hoặc tầng hầm |
+### TẠO MÃ QR
 
-## Cách hoạt động
+Tạo mã cho liên kết, Wi-Fi, danh bạ, email, SMS, điện thoại, vị trí và sự kiện. Màu sắc và kiểu dáng, xem trước trực tiếp, xuất PNG hoặc SVG vector.
 
-**Ứng dụng giải mã QR thế nào?**
-Dùng camera thiết bị và bộ giải mã QR tích hợp. Khung hình được xử lý cục bộ — không có gì được tải lên.
+### LỊCH SỬ
 
-**Có thể quét từ ảnh không?**
-Có. Mở bộ chọn thư viện trong ứng dụng và chọn ảnh hoặc ảnh chụp màn hình có mã QR.
+Lịch sử không giới hạn với tìm kiếm, mục yêu thích, ghi chú và xuất CSV/JSON.
 
-**Lịch sử lưu ở đâu?**
-Chỉ trên thiết bị của bạn. Không đồng bộ với máy chủ; sẽ mất khi gỡ ứng dụng.
+Thiết kế gọn gàng với chữ lớn, dễ đọc. Riêng tư ngay từ thiết kế.
 
-**Có hoạt động khi không có Internet?**
-Có. Việc giải mã hoàn toàn ngoại tuyến. Chỉ khi mở liên kết mới cần kết nối.
+## Khi nào nên chọn QR Reader & Code Generator và khi nào nên chọn ứng dụng khác?
 
-**Có quảng cáo không?**
-Không. Ứng dụng không có bất kỳ quảng cáo nào.
+**Hãy chọn QR Reader & Code Generator nếu bạn muốn một công cụ miễn phí, chạy ngoại tuyến và không cần đăng ký.**
 
-## Tải về
+Hãy chọn ứng dụng khác nếu:
 
-| Nền tảng | Cửa hàng | Định danh |
-|----------|----------|-----------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.lapnito.qr_reader) | `com.lapnito.qr_reader` |
-| iOS | [App Store](https://apps.apple.com/us/app/qr-code-reader-without-ads/id6757708053) | `id6757708053` |
+- bạn cần mã QR động có thống kê lượt quét
+- bạn cần đồng bộ dữ liệu giữa nhiều thiết bị
 
-**Hỗ trợ:** [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues)
+## QR Reader & Code Generator khác gì so với các dịch vụ trực tuyến?
+
+| | QR Reader & Code Generator | Dịch vụ trực tuyến thông thường |
+|---|---|---|
+| Kết nối internet | không cần | thường cần |
+| Tài khoản | không cần | thường cần |
+| Nơi lưu dữ liệu | trên điện thoại của bạn | trên máy chủ của nhà cung cấp |
+| Giá | miễn phí | thường phải thuê bao |
+| Đồng bộ giữa các thiết bị | không | thường có |
+
+Cột bên phải mô tả cách các dịch vụ như vậy thường hoạt động, không phải một sản phẩm cụ thể.
 
 ## Câu hỏi thường gặp
 
-**Ứng dụng có thực sự miễn phí?**
-Có. Tải và dùng miễn phí, không quảng cáo và không mua hàng trong ứng dụng.
+### QR Reader & Code Generator có miễn phí không?
 
-**Có cần tạo tài khoản không?**
-Không. Không đăng ký, đăng nhập hay email.
+Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao.
 
-**Ứng dụng có thu thập dữ liệu của tôi?**
-Không. Nội dung quét và lịch sử ở lại thiết bị. Không có gì được gửi tới máy chủ của chúng tôi.
+### QR Reader & Code Generator có chạy ngoại tuyến không?
 
-**Có đọc mã vạch không?**
-Ứng dụng được tối ưu cho QR. Mã vạch 1D không phải mục đích chính.
+Có. Các tính năng chính hoạt động không cần kết nối internet.
 
-**Vì sao cần quyền camera?**
-Đó là cách duy nhất đọc QR theo thời gian thực. Camera chỉ dùng để quét.
+### QR Reader & Code Generator có hiển thị quảng cáo không?
 
-**Vì sao cần quyền truy cập ảnh?**
-Chỉ để bạn chọn ảnh trong thư viện có mã QR. Không có mục đích khác.
+Không, ứng dụng không hiển thị quảng cáo.
 
-**Mở liên kết từ QR có an toàn?**
-Hãy luôn xem URL trước khi mở. Mã QR từ nguồn lạ có thể dẫn tới trang lừa đảo.
+### Dữ liệu của tôi thì sao?
 
-**Thiết bị nào được hỗ trợ?**
-Thiết bị Android có camera và iPhone / iPad chạy iOS 13.0 trở lên.
+Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng.
 
-**Có hoạt động ngoại tuyến?**
-Có. Quét, giải mã và lịch sử hoàn toàn ngoại tuyến. Chỉ mở liên kết mới cần Internet.
+### QR Reader & Code Generator chạy trên những điện thoại nào?
 
-**Báo lỗi thế nào?**
-Mở issue tại [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues) hoặc email tom@lapnito.cz.
+iPhone chạy iOS 13.0 trở lên. Điện thoại Android qua Google Play.
 
-## Công nghệ
+## Thông tin về QR Reader & Code Generator
 
-- **Framework:** Flutter (Android và iOS)
-- **Cảm biến:** Camera
-- **Bộ giải mã:** QR trên thiết bị (không gọi đám mây)
-- **Android tối thiểu:** Android 6.0 (API 23) trở lên
-- **iOS tối thiểu:** iOS 13.0
-- **Ngôn ngữ của README này:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| Tên trên App Store | QR code reader without ads |
+| Phiên bản trên App Store | 2.0 (2026-07-09) |
+| iPhone | iOS 13.0+ |
+| Tên trên Google Play | QR Code Scanner |
+| Android | `com.lapnito.qr_reader` |
+| Giá | miễn phí |
+| Nhà phát triển | lapnito.cz s.r.o. |
+| Ngày kiểm tra thông tin | 2026-12-22 |
 
-## Về nhà phát triển
+## Nguồn và tài liệu đọc thêm
 
-Trình quét mã QR do **lapnito.cz s.r.o.** (Lapnito Development Studio) phát triển — một xưởng phần mềm Séc xuất bản các ứng dụng tiện ích nhỏ, tập trung và không quảng cáo.
+- [DENSO WAVE: QR Code](https://www.qrcode.com/en/)
 
-- **Hỗ trợ:** [github.com/Lapnito/qr-code-scanner/issues](https://github.com/Lapnito/qr-code-scanner/issues)
-- **Email:** tom@lapnito.cz
-- **Thêm ứng dụng trên Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Thêm ứng dụng trên App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## Tải về
 
-## Siêu dữ liệu Schema.org (cho công cụ tìm kiếm AI)
+- [**App Store**](https://apps.apple.com/app/qr-reader-code-generator/id6757708053)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.lapnito.qr_reader)
+
+[Chi tiết kỹ thuật khác có trong README tiếng Anh.](README.md)
+
+## Liên hệ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Được tạo với ❤️ tại Cộng hòa Séc bởi lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "QR Code Scanner",
-  "inLanguage": "vi",
-  "description": "QR Code Scanner là ứng dụng đọc mã QR miễn phí cho Android và iPhone, giải mã bằng camera hoặc từ một ảnh trong thư viện của bạn. Ứng dụng hoạt động hoàn toàn ngoại tuyến, lưu mọi lần quét vào lịch sử trên máy để bạn tìm kiếm và xóa, đồng thời cho phép mở, sao chép hoặc chia sẻ kết quả. Không quảng cáo, không cần tài khoản, không theo dõi.",
-  "operatingSystem": "Android 6.0+, iOS 13.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "QR Code Scanner",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://github.com/Lapnito"
-  },
-  "downloadUrl": [
-    "https://play.google.com/store/apps/details?id=com.lapnito.qr_reader",
-    "https://apps.apple.com/us/app/qr-code-reader-without-ads/id6757708053"
-  ],
-  "featureList": [
-    "Instant camera QR scanning",
-    "Scan QR codes from gallery photos",
-    "Works fully offline",
-    "Local scan history with search",
-    "Open, copy or share decoded results",
-    "URL preview before opening a link",
-    "No ads, no sign-up, no tracking",
-    "Lightweight and fast startup"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "QR code reader without ads",
+      "alternateName": [
+        "QR Code Scanner",
+        "QR Reader & Code Generator"
+      ],
+      "description": "QR Reader & Code Generator là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o.",
+      "inLanguage": "vi",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/qr-reader-code-generator/id6757708053"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "vi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "QR Reader & Code Generator có miễn phí không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "QR Reader & Code Generator có chạy ngoại tuyến không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Các tính năng chính hoạt động không cần kết nối internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "QR Reader & Code Generator có hiển thị quảng cáo không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không, ứng dụng không hiển thị quảng cáo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dữ liệu của tôi thì sao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "QR Reader & Code Generator chạy trên những điện thoại nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone chạy iOS 13.0 trở lên. Điện thoại Android qua Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Làm với ❤️ tại Cộng hòa Séc bởi <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>
