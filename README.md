@@ -129,7 +129,7 @@ Open an issue at [github.com/Lapnito/qr-code-scanner/issues](https://github.com/
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/qr-code-reader-without-ads) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
 
 ## Sources and further reading
 
